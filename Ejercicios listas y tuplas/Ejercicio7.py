@@ -9,8 +9,8 @@ resultante.
 abecedario = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k', 'l', 'm', 'n', 'ñ', 'o', 'p', 'q', 'r', 's','t', 'u', 'v', 'w', 'x', 'y', 'z']
 resultado=[]
 
-for i in range (len(abecedario)):
-    if (i + 1) % 3 != 0:
-        resultado.append(abecedario[i])
+for i in range (27): 
+    if (i + 1) % 3 != 0: # si el numero no es multiplo de 3 lo guarda en abecedario 
+        resultado.append(abecedario[i]) # añade el valor a la lista: resultado
 
 print(resultado)    
