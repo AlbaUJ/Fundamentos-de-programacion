@@ -10,5 +10,5 @@ ganadores = []
 for i in range (1,6+1):
     numero = int(input(f"dime el numero {i} ganadores de la primitiva: "))
     ganadores.append(numero)
-ganadores.sort()
+ganadores.sort() # ordena la lista en orden ascendente 
 print(f"los numeros ganadores de la primitiva son: {ganadores}")
