@@ -15,6 +15,6 @@ nota = []
 
 for i in asignaturas:
     pregunta = input(f"que nota has sacado en {i}: ")
-    nota.append(pregunta)
-for j in range (len(asignaturas)):
+    nota.append(pregunta) # añade las notas a la lista pregunta
+for j in range (len(asignaturas)): # el len cuenta cuantas asignaturas hay en la lista, tambien se podria hacer con un range(5) si fueran 5 asignaturas
     print (f"En {asignaturas[j]} has sacado {nota[j]}", end=", ")
