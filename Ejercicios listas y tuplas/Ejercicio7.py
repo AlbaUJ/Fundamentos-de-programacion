@@ -14,3 +14,7 @@ for i in range (27):
         resultado.append(abecedario[i]) # añade el valor a la lista: resultado
 
 print(resultado)    
+
+
+# % calcula el resto de la division
+# En el if, si el resto de dividir i+1 entre 3 es distinto de 0 añade la letra de esa posición en resultado
